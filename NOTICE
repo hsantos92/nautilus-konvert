@@ -1,0 +1,5 @@
+Nautilus Konvert is an independent integration for https://github.com/enesehs/konvert.
+The action identifiers, labels, categories, arguments and defaults in
+nautilus_konvert.py are adapted from Konvert v0.5.2 src/desktop/dolphin.rs,
+copyright enesehs and Konvert contributors, licensed GPL-3.0-or-later.
+This project is distributed under GPL-3.0-or-later; see LICENSE.
